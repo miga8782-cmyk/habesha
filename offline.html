@@ -1,0 +1,31 @@
+<?php
+// ============================================================
+// Habesha Jobs – Offline Fallback Page
+// ============================================================
+?>
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline | Habesha Jobs</title>
+  <script>(function(){const t=localStorage.getItem('hj_theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);})();</script>
+  <style>
+    :root{--bg:#F9F8F6;--text:#2C2A28;--muted:#6B6864;--primary:#0E6B56;--border:#E4E2DF}
+    [data-theme=dark]{--bg:#0F0E0C;--text:#EAE8E5;--muted:#9C9894;--primary:#10B893;--border:#2E2B28}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;text-align:center}
+    h1{font-size:2rem;font-weight:800;margin-bottom:12px}
+    p{color:var(--muted);margin-bottom:24px;line-height:1.7}
+    a{display:inline-block;padding:12px 28px;background:var(--primary);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div>
+    <div style="font-size:3rem;margin-bottom:24px" aria-hidden="true">📶</div>
+    <h1>You're offline</h1>
+    <p>It looks like you've lost your internet connection.<br>Check your connection and try again.</p>
+    <a href="/" onclick="location.reload();return false;">Try Again</a>
+  </div>
+</body>
+</html>

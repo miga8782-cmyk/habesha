@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /uploads/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /database/
+
+Sitemap: https://habeshajob.site/sitemap.php
